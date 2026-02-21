@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Landscaping Financial Dashboard</title>
+  <style>
+    :root{--bg:#f3f7fb;--card:#fff;--text:#102a43;--muted:#627d98;--teal:#0f766e;--warn:#b45309;--bad:#b91c1c}
+    body{margin:0;background:var(--bg);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--text)}
+    .wrap{max-width:980px;margin:0 auto;padding:20px}
+    h1{margin:8px 0 2px;font-size:30px}.sub{color:var(--muted);margin:0 0 16px}
+    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+    .card{background:var(--card);border-radius:14px;padding:14px;box-shadow:0 2px 12px rgba(16,42,67,.08)}
+    .k{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+    .v{font-size:30px;font-weight:800;margin-top:2px}
+    .ok{color:var(--teal)} .warn{color:var(--warn)} .bad{color:var(--bad)}
+    .row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+    table{width:100%;border-collapse:collapse}.tcard{background:#fff;border-radius:14px;padding:12px;box-shadow:0 2px 12px rgba(16,42,67,.08)}
+    th,td{font-size:14px;padding:8px;border-bottom:1px solid #e6edf5;text-align:left}
+    th{color:var(--muted);font-weight:600}
+    .footer{margin-top:14px;color:var(--muted);font-size:13px}
+    @media(max-width:860px){.grid{grid-template-columns:1fr 1fr}.row{grid-template-columns:1fr}}
+    @media(max-width:560px){h1{font-size:24px}.grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Landscaping Weekly Financial Dashboard</h1>
+    <p class="sub">Week of Feb 17, 2026 · mobile-friendly example</p>
+
+    <section class="grid">
+      <div class="card"><div class="k">Revenue</div><div class="v">$18.5k</div></div>
+      <div class="card"><div class="k">Gross Margin</div><div class="v warn">46%</div></div>
+      <div class="card"><div class="k">Cash Collected</div><div class="v">$14.8k</div></div>
+      <div class="card"><div class="k">Leads In</div><div class="v">42</div></div>
+      <div class="card"><div class="k">Close Rate</div><div class="v ok">61%</div></div>
+      <div class="card"><div class="k">Outstanding AR</div><div class="v bad">$9.3k</div></div>
+    </section>
+
+    <section class="row">
+      <div class="tcard">
+        <h3>Channel ROI</h3>
+        <table>
+          <tr><th>Channel</th><th>Spend</th><th>Booked</th><th>Cost/Booked</th></tr>
+          <tr><td>Google LSA</td><td>$420</td><td>6</td><td>$70</td></tr>
+          <tr><td>Facebook</td><td>$300</td><td>5</td><td>$60</td></tr>
+          <tr><td>Referrals</td><td>$0</td><td>4</td><td>$0</td></tr>
+        </table>
+      </div>
+      <div class="tcard">
+        <h3>Action Queue</h3>
+        <ul>
+          <li>Call overdue invoices &gt;14 days ($3.2k)</li>
+          <li>Fix callback causes (3 this week)</li>
+          <li>Raise budget on best lead source</li>
+          <li>Send follow-up to all open estimates</li>
+        </ul>
+      </div>
+    </section>
+
+    <p class="footer">Built for quick weekly review. Next step: connect to live Google Sheet or CRM API.</p>
+  </div>
+</body>
+</html>
